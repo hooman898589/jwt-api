@@ -1,0 +1,25 @@
+meta {
+  name: regester
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/api/v1/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"hooman",
+    "password":"123456",
+    "password_confirmation":"123456",
+    "email":"hooman435@gmail.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

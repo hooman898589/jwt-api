@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "jwt-api",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
